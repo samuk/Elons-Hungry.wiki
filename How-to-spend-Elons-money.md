@@ -1,6 +1,10 @@
 Draft for how to spend [$6Bn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
 
-**Version 0.3 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
+**Version 0.3 Split the money between each of the below organizations.**
+
+Split based on their last 5-year income, to give some proxy for capacity to manage money. 
+1st year give them 2x 2021 income, 2nd year give them 2x that, third year give them 2x that etc until it's spent. 
+Give money Via [Open Collective](https://opencollective.com/) for transparency.
 
 Requirement, they spend at least 20%? 50%? 80%? of funds on land, It's mapped in 1m2 parcels via [What Free Words](https://github.com/pballett/whatfreewords) Annual reporting of each parcel happens via [Starlink](https://www.starlink.com/) 
 

@@ -1,11 +1,12 @@
 Draft for how to spend Elons money, edits/ pull requests welcome.
 
 **Version 0.2 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
+Maybe with a requirement, they spend at least 50% of funds on land? 
 
 ## 1. A Growing Culture (International) 
 [@agcconnect](https://twitter.com/agcconnect)
 
-A Growing Culture (AGC) promotes farmer autonomy and agroecological innovation through outreach, information exchange, and advocacy. Their work offers a holistic approach to supporting farmers. Through collaborative partnerships and AGC’s knowledge sharing platform, the Library for Food Sovereignty, farmers play a lead role in the documentation and exchange of information and agroecological techniques. 
+A Growing Culture (AGC) promotes farmer autonomy and agroecological innovation through outreach, information exchange, and advocacy. Their work offers a holistic approach to supporting farmers. Through collaborative partnerships and AGC’s knowledge-sharing platform, the Library for Food Sovereignty, farmers play a lead role in the documentation and exchange of information and agroecological techniques. 
 
 ## 2. AgroEcology Fund (International) 
 [@FundAgroecology](https://twitter.com/FundAgroecology)

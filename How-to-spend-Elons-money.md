@@ -1,4 +1,4 @@
-Draft for how to spend Elons money, edits/ pull requests welcome.
+Draft for how to spend [$6Bn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
 
 **Version 0.3 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
 

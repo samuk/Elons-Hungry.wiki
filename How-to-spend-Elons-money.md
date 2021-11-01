@@ -1,7 +1,7 @@
 Draft for how to spend Elons money, edits/ pull requests welcome.
 
 **Version 0.2 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
-Maybe with a requirement, they spend at least 50% of funds on land? 
+With a requirement, they spend at least 20%? 50%? 80%? of funds on land, & innovate on how to give access to that land? 
 
 ## 1. A Growing Culture (International) 
 [@agcconnect](https://twitter.com/agcconnect)

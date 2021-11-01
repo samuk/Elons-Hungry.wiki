@@ -1,6 +1,6 @@
 Draft for how to spend Elons money, edits/ pull requests welcome.
 
-**0.1 Give 333m to each of the below organizations.**
+**0.2 Give 333m to each of the below organizations. Via[Open Collective](https://opencollective.com/) for transparency**
 
 ## 1. A Growing Culture (International)
 

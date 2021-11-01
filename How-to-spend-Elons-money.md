@@ -2,9 +2,9 @@ Draft for how to spend Elons money, edits/ pull requests welcome.
 
 **Version 0.3 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
 
-Requirement, they spend at least 20%? 50%? 80%? of funds on land, this land is mapped in 1m2 parcels via [What Free Words](https://github.com/pballett/whatfreewords) Annual reporting of each parcel happens via [Starlink](https://www.starlink.com/) 
+Requirement, they spend at least 20%? 50%? 80%? of funds on land, It's mapped in 1m2 parcels via [What Free Words](https://github.com/pballett/whatfreewords) Annual reporting of each parcel happens via [Starlink](https://www.starlink.com/) 
 
-The custodianship of each parcel is managed through some kind of blockchain. Any rental/ sale transactions happen through Opencollective with the Blockchain as the backend
+The custodianship of each parcel is managed through [some kind of blockchain](https://www.sciencedirect.com/science/article/pii/S1319157820304912). Any rental/ sale transactions happen through Opencollective with the Blockchain as the backend
 
 ## 1. A Growing Culture (International) 
 [@agcconnect](https://twitter.com/agcconnect)

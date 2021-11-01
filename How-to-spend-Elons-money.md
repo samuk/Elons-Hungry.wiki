@@ -1,6 +1,6 @@
 Draft for how to spend Elons money, edits/ pull requests welcome.
 
-**Version 0.2 Give 333m to each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
+**Version 0.2 Split the money equally between each of the below organizations. Via [Open Collective](https://opencollective.com/) for transparency**
 
 ## 1. A Growing Culture (International) 
 [@agcconnect](https://twitter.com/agcconnect)
@@ -100,5 +100,9 @@ Nairobi, Kenyaalin.net
 ## 20 Biovison 
 [@FutureForAll](https://twitter.com/FutureForAll)
 Promoting and supporting agroecological solutions to transform #foodsystems; actively engaged in advocacy and policy dialogues #SDG2 #Agroecology
+
+## 21 AFSA
+[@Afsafrica](https://twitter.com/Afsafrica)The Alliance for Food Sovereignty in Africa (AFSA) is an African voice advocating for the rights of small-scale food producers. Follow us and join our struggle!
+Africaafsafrica.org
 
 Ref https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/

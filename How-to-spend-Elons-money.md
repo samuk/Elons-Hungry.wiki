@@ -105,4 +105,9 @@ Promoting and supporting agroecological solutions to transform #foodsystems; act
 [@Afsafrica](https://twitter.com/Afsafrica)The Alliance for Food Sovereignty in Africa (AFSA) is an African voice advocating for the rights of small-scale food producers. Follow us and join our struggle!
 Africaafsafrica.org
 
+## 22 ESAFF Uganda
+[@ESAFFUG](https://twitter.com/ESAFFUG)
+Eastern and Southern Africa Small Scale Farmers' Forum (ESAFF) Uganda is a farmers-led movement influencing favourable agriculture related policies & practices
+Plot 226 Buye-Ntinda, Kampala esaffuganda.org
+
 Ref https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/

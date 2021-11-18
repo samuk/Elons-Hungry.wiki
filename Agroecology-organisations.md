@@ -108,7 +108,9 @@ Plot 226 Buye-Ntinda, Kampala esaffuganda.org
 
 Ref https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/
 
-
+## 23 The Centre for Agroecology, Water, and Resilience 
+[@CoventryCAWR](https://twitter.com/CoventryCAWR)
+(CAWR) is driving innovative, transdisciplinary research on the understanding and development of resilient food and water systems internationally.
 
 ## Draft for how to spend [XBn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
 

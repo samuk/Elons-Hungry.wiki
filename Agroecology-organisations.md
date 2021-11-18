@@ -1,18 +1,3 @@
-Draft for how to spend [$6Bn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
-
-**Version 0.3 Split the money between each of the below organizations.**
-
-Split based on their last 5-year income, to give some proxy for capacity to manage money. 
-1st year give them 2x 2021 income, 2nd year give them 2x that, third year give them 2x that etc until it's spent. 
-Give money Via [Open Collective](https://opencollective.com/) for transparency.
-
-Requirement, they spend at least 20%? 50%? 80%? of funds on land, and act as temporary custodians of it. It's mapped in 1m2 parcels via [What Free Words](https://github.com/pballett/whatfreewords) Annual photo reporting of each parcel happens via [Starlink](https://www.starlink.com/) and  a drone overflight of all land parcels.
-
-The custodianship of each parcel is managed through [some kind of blockchain](https://www.sciencedirect.com/science/article/pii/S1319157820304912). 
-Any sale transactions happen through the Blockchain as the backend. Open collective as frontend.
-
-Where the land holder is an individual the blockchain records their photo and What Free Word home address. Allows them to nominate another blockchain address as a 'will' in event of their death.
-
 ## 1. A Growing Culture (International) 
 [@agcconnect](https://twitter.com/agcconnect)
 
@@ -122,3 +107,22 @@ Eastern and Southern Africa Small Scale Farmers' Forum (ESAFF) Uganda is a farme
 Plot 226 Buye-Ntinda, Kampala esaffuganda.org
 
 Ref https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/
+
+
+
+## Draft for how to spend [XBn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
+
+This page started out as a thought experiment in response to the above Tweet, 
+
+ **Version 0.3 Split the money between each of the above organizations.**
+
+Split based on their last 5-year income, to give some proxy for capacity to manage money. 
+1st year give them 2x 2021 income, 2nd year give them 2x that, third year give them 2x that, etc until it's spent. 
+Give money Via [Open Collective](https://opencollective.com/) for transparency.
+
+Requirement, they spend at least 20%? 50%? 80%? of funds on land, and act as temporary custodians of it. It's mapped in 1m2 parcels via [What Free Words](https://github.com/pballett/whatfreewords)
+
+The custodianship of each parcel is managed through [some kind of blockchain](https://www.sciencedirect.com/science/article/pii/S1319157820304912). 
+Any sale transactions happen through the Blockchain as the backend. 
+
+Where the landholder is an individual the blockchain records [some auth data - Biometric is complicated, how to respect privacy] Allow them to nominate another blockchain address as a 'will' in event of their death.

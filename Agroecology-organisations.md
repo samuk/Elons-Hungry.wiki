@@ -114,6 +114,24 @@ Plot 226 Buye-Ntinda, Kampala esaffuganda.org
 [@AgroecologyMap](https://twitter.com/AgroecologyMap)
 Map & FOSS stack for mapping agroecology
 
+## 25 Agroecology Europe
+[@AgroecologyE](https://twitter.com/AgroecologyE)
+The European Association for Agroecology
+Does not appear to have a map
+
+## 26 Association for food sovereignty in Africa
+No Twitter
+[Web](https://www.synchronicityearth.org/partner/alliance-for-food-sovereignty-in-africa-afsa/#:~:text=The%20Alliance%20for%20Food%20Sovereignty,%2C%20environmentalists%2C%20and%20consumer%20associations.)
+Does not appear to have a map
+
+## 27 ALISEA
+No Twitter
+[web](https://ali-sea.org/)
+Have this map (which is not working for me right now)
+
+
+
+
 [Ref for the start of above list]( https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/)
 
 ## Draft for how to spend [XBn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.

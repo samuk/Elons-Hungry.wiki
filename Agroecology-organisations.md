@@ -106,15 +106,19 @@ Africaafsafrica.org
 Eastern and Southern Africa Small Scale Farmers' Forum (ESAFF) Uganda is a farmers-led movement influencing favourable agriculture related policies & practices
 Plot 226 Buye-Ntinda, Kampala esaffuganda.org
 
-Ref https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/
-
 ## 23 The Centre for Agroecology, Water, and Resilience 
 [@CoventryCAWR](https://twitter.com/CoventryCAWR)
 (CAWR) is driving innovative, transdisciplinary research on the understanding and development of resilient food and water systems internationally.
 
+## 24 Agroecology map
+[@AgroecologyMap](https://twitter.com/AgroecologyMap)
+Map & FOSS stack for mapping agroecology
+
+[Ref for the start of above list]( https://foodtank.com/news/2020/06/these-18-organizations-are-building-a-stronger-food-system-through-agroecology/)
+
 ## Draft for how to spend [XBn of Elons money](https://twitter.com/elonmusk/status/1454808104256737289) to solve world hunger, edits/ pull requests welcome.
 
-This page started out as a thought experiment in response to the above Tweet, 
+This page started out as a thought experiment in response to annoyance at the above Tweet, 
 
  **Version 0.3 Split the money between each of the above organizations.**
 

@@ -1,1 +1,1 @@
-See [Elons Hungry](https://github.com/samuk/Elons-Hungry/wiki/How-to-spend-Elons-money) for a thought experiment on how to spend Elons 6Bn no real expectation it will come to anything.
+See [Elons Hungry](https://github.com/samuk/Elons-Hungry/wiki/Agroecology-organisations#draft-for-how-to-spend-xbn-of-elons-money-to-solve-world-hunger-edits-pull-requests-welcome) for a thought experiment on how to spend Elons 6Bn no real expectation it will come to anything.
